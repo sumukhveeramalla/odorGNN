@@ -1,0 +1,6 @@
+,test_auroc,test_auroc,test_macro_f1,test_macro_f1
+,mean,std,mean,std
+model,,,,
+gcn_contrastive,0.808,0.0058,0.1722,0.0143
+gcn_cooc,0.7758,0.0073,0.1708,0.0143
+gcn_focal,0.7923,0.0045,0.1675,0.0139

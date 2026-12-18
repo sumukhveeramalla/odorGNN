@@ -1,0 +1,5 @@
+n_molecules,top_atom_hit_rate,chance_rate,control
+48,1.0,0.12354138916638917,S-molecules WITHOUT sulfur-type labels; 'alliaceous' score; top atom S
+18,0.0,0.1026314734648068,fruity molecules containing S; 'fruity' score; top atom S
+60,0.0,0.11771590730104659,woody molecules; 'woody' score; top atom a heteroatom
+23,0.13043478260869565,0.2245214545115937,woody esters; 'woody' score; top atom in ester

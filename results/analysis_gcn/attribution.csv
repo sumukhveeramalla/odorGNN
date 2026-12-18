@@ -1,0 +1,5 @@
+n_molecules,top_atom_hit_rate,chance_rate,label,check
+8,1.0,0.16339285714285715,alliaceous,top atom is sulfur
+11,1.0,0.2550964187327824,garlic,top atom is sulfur
+44,1.0,0.1965208087367178,sulfurous,top atom is sulfur
+40,1.0,0.3194110361602622,fruity,top atom in ester group
