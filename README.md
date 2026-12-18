@@ -2,7 +2,7 @@
 
 Predicting odor descriptors from molecular structure. Fingerprint baselines vs. a GCN and a graph transformer, on scaffold splits, with an enantiomer case study.
 
-## Headline results (3 scaffold splits, mean ± sd; full write-up in `results/REPORT.md`)
+## Headline results 
 
 | Model | Test mean AUROC | Test macro-F1 |
 |---|---|---|
@@ -70,4 +70,4 @@ bash run_all.sh        # downloads the data, then runs every experiment in the p
 - The stereo-aware training set has few chiral molecules (325 in the chirality training split), so the chirality result is a small-data case study, not a benchmark.
 - 468 of the 478 Keller 2016 molecules are also in GoodScents/Leffingwell, so the perceptual probe uses only the 49 Keller molecules the model never trained or early-stopped on. It is small.
 - Hyperparameters were set once, not tuned. Differences under ~0.01 AUROC are within seed noise.
-- `make_figures.py` draws plain-matplotlib versions of the report figures; the figures in `results/figures/` were drawn from the same data with extra styling.
+- `make_figures.py` draws plain-matplotlib versions of the figures; the figures in `results/figures/` were drawn from the same data with extra styling.
